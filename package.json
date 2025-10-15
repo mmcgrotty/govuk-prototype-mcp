@@ -1,0 +1,35 @@
+{
+  "name": "govuk-prototype-kit-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for GOV.UK Prototype Kit - create and manage prototypes",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "govuk-prototype-mcp-server": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node build/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "govuk",
+    "prototype-kit",
+    "prototyping",
+    "frontend"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
